@@ -1,3 +1,13 @@
+# 📌 목차
+- [컨벤션을 정한 이유](#컨벤션을-정한-이유)
+- [Issue Convention](#issue-convention)
+- [PR 컨벤션 (Pull Request Convention)](#pr-컨벤션-pull-request-convention)
+- [커밋 메시지 컨벤션 (Commit Convention)](#커밋-메시지-컨벤션-commit-convention)
+- [Branch Convention (Git Flow)](#branch-convention-git-flow)
+- [Code Convention (코드 스타일 규칙)](#code-convention-코드-스타일-규칙)
+
+
+
 # 컨벤션을 정한 이유
 본 프로젝트는 1인 개발이지만, 실제 협업 환경을 경험하고 유지보수성과 확장성을 고려한 개발을 위해 컨벤션을 도입했습니다.
 
@@ -10,6 +20,8 @@
 >단순 기능 구현을 넘어, 협업 가능성과 구조적 사고를 갖춘 개발 역량을 기르는 것이 목표입니다.
 
 ---
+
+(#issue-convention)
 
 # Issue Convention
 ## 1. 목적
@@ -258,8 +270,11 @@ public ResponseEntity<Void> createGathering(
 ### 주석 규칙
 -  java doc 방식으로의 사용을 지양한다.
   예시
-  > // TODO: 아직 완료되지 않았거나 나중에 구현해야하는 부분
-  > // FIXME: 잘못되었거나 수정이 필요한 부분
-  > // HACK: 임시방편으로 해결한 부분
-  > // XXX: 위험하거나 잠재적으로 문제를 가지고 있는 부분
+```java
+// TODO: 아직 완료되지 않았거나 나중에 구현해야하는 부분
+// FIXME: 잘못되었거나 수정이 필요한 부분
+// HACK: 임시방편으로 해결한 부분
+// XXX: 위험하거나 잠재적으로 문제를 가지고 있는 부분
+```
+
 -모든 비즈니스 로직에서 발생하는 예외는 RuntimeException을 상속한 CustomException을 사용한다
