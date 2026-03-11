@@ -1,14 +1,14 @@
 # 📌 목차
-- [컨벤션을 정한 이유](#컨벤션을-정한-이유)
-- [Issue Convention](#issue-convention)
-- [PR 컨벤션 (Pull Request Convention)](#pr-컨벤션-pull-request-convention)
-- [커밋 메시지 컨벤션 (Commit Convention)](#커밋-메시지-컨벤션-commit-convention)
-- [Branch Convention (Git Flow)](#branch-convention-git-flow)
-- [Code Convention (코드 스타일 규칙)](#code-convention-코드-스타일-규칙)
+- [컨벤션을 정한 이유](#0.-컨벤션을-정한-이유)
+- [1.Issue Convention](#1.-issue-convention)
+- [2. PR 컨벤션 (Pull Request Convention)](#2.-pr-컨벤션-pull-request-convention)
+- [3. 커밋 메시지 컨벤션 (Commit Convention)](#3.-커밋-메시지-컨벤션-commit-convention)
+- [4. Branch Convention (Git Flow)](#4.-branch-convention-git-flow)
+- [5. Code Convention (코드 스타일 규칙)](5.-#code-convention-코드-스타일-규칙)
 
 
 
-# 컨벤션을 정한 이유
+# 0. 컨벤션을 정한 이유
 본 프로젝트는 1인 개발이지만, 실제 협업 환경을 경험하고 유지보수성과 확장성을 고려한 개발을 위해 컨벤션을 도입했습니다.
 
 - Commit: 변경 이력을 명확히 관리하고, 기능 단위로 커밋을 나누어 추적과 코드 리뷰를 용이하게 하기 위해
@@ -23,7 +23,7 @@
 
 (#issue-convention)
 
-# Issue Convention
+# 1. Issue Convention
 ## 1. 목적
 이슈는 작업 단위를 정의하고 작업의 배경과 목표를 명확히 하기 위해 작성한다.
 모든 개발 작업은 이슈를 기반으로 진행하는 것을 원칙으로 한다. 
@@ -38,7 +38,7 @@
 
 ---
 
-# PR 컨벤션 (Pull Request Convention)
+# 2. PR 컨벤션 (Pull Request Convention)
 ## 1. 목적
 PR은 코드 변경 사항을 리뷰받고, 변경의도를 명확히 하기 위해 작성한다.
 
@@ -89,7 +89,7 @@ PR은 코드 변경 사항을 리뷰받고, 변경의도를 명확히 하기 위
 
 ---
 
-# Branch Convention((Git Flow))
+# 3. Branch Convention((Git Flow))
 ## 본 프로젝트는 작업 단위를 명확히 분리하고, 협업 흐름을 정리하기 위해 브랜치 컨벤션을 사용한다.
 
 - Git Flow는 Vincent driessen이 그의 블로그에 2010년에 올린 A successful Git branching model 이라는 글이 인기를 끌며 대중적으로 사용되게된 브랜치 전략이다.
@@ -108,9 +108,9 @@ PR은 코드 변경 사항을 리뷰받고, 변경의도를 명확히 하기 위
 
 ### 🔹 보조 브랜치
 
-- `feature/*` : 기능 개발  
+- `feat/*` : 기능 개발  
 - `fix/*` : 버그 수정  
-- `refactor/*` : 리팩토링  
+- `refact/*` : 리팩토링  
 - `docs/*` : 문서 작업  
 - `release/*` : 배포 준비  
 - `hotfix/*` : 운영 중 긴급 수정  
@@ -119,12 +119,11 @@ PR은 코드 변경 사항을 리뷰받고, 변경의도를 명확히 하기 위
 
 ### 🔹 브랜치 생성 규칙
 
-타입/이슈번호-작업요약
+이슈번호-타입-작업요약
 
 예시:
-- feature/12-login
-- fix/23-cart-error
-- hotfix/45-payment-bug
+- 12-feat/login
+- 23-fix-cart-error
 
 ---
 
@@ -137,7 +136,7 @@ PR은 코드 변경 사항을 리뷰받고, 변경의도를 명확히 하기 위
 - 띄어쓰기(공백)은 `-(하이폰)`으로 대체한다.
 
 ---
-# Code Convention (코드 스타일 규칙)
+# 4. Code Convention (코드 스타일 규칙)
 ## 일관된 코드 스타일을 유지하여 가독성을 높이고,   유지보수성과 협업 효율을 향상시키기 위해 코드 컨벤션을 도입한다.
 
 ### 1. 생성자 및 Lombok 사용 규칙
