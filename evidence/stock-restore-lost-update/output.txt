@@ -1,0 +1,12 @@
+# StockRestoreLostUpdateTest 재실행 기록 (2026-10-10, 코드 1ba1a9f, Testcontainers MySQL)
+
+## 1) 1ba1a9f 그대로 (increaseStockAtomic)
+tests="1" skipped="0" failures="0"   BUILD SUCCESSFUL
+
+## 2) increaseStock 만 개선 전 방식(before-fix.diff)으로 되돌림
+  <testcase name="복구 트랜잭션이 옵션을 먼저 읽은 뒤 다른 주문이 재고 차감을 커밋해도, 복구가 그 차감을 덮어쓰지 않는다" classname="ccommit.stylehub.product.service.StockRestoreLostUpdateTest" time="1.426">
+    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: 9&#10; but was: 10" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: 9
+ but was: 10
+	at ccommit.stylehub.product.service.StockRestoreLostUpdateTest.restoreDoesNotOverwriteConcurrentDecrease(StockRestoreLostUpdateTest.java:97)
+BUILD FAILED

@@ -1,0 +1,1 @@
+select p1_0.product_id,u1_0.user_id,u1_0.store_name,p1_0.name,p1_0.main_category,p1_0.sub_category,p1_0.price,p1_0.image_url from products p1_0 join users u1_0 on u1_0.user_id=p1_0.user_id where u1_0.store_status='APPROVED' order by p1_0.product_id desc limit 499980,21

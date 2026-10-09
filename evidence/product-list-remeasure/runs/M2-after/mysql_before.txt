@@ -1,0 +1,7 @@
+Bytes_sent	5303581608
+Com_select	520232
+Created_tmp_tables	69066
+Handler_read_rnd_next	728162
+Innodb_rows_read	37398697
+Questions	3116226
+Sort_rows	3571

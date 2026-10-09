@@ -1,0 +1,30 @@
+[2026-09-29 18:40:14,121] baewonjin-ui-MacBookPro/INFO/locust.main: Starting Locust 2.43.4
+[2026-09-29 18:40:14,139] baewonjin-ui-MacBookPro/INFO/locust.main: Run time limit set to 120 seconds
+[2026-09-29 18:40:52,485] baewonjin-ui-MacBookPro/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-09-29 18:40:56,489] baewonjin-ui-MacBookPro/INFO/locust.runners: All users spawned: {"OrderUser": 100} (100 total users)
+[2026-09-29 18:42:13,613] baewonjin-ui-MacBookPro/INFO/locust.main: --run-time limit reached, shutting down
+[2026-09-29 18:42:13,742] baewonjin-ui-MacBookPro/INFO/locust.main: writing html report to file: report_before.html
+[2026-09-29 18:42:13,744] baewonjin-ui-MacBookPro/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     POST /orders (hot)                                                              8622     0(0.00%) |    618      49    1403    600 |   72.13        0.00
+POST     POST /orders (random)                                                           2217 1482(66.85%) |    543      15    1514    530 |   18.55       12.40
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     10839 1482(13.67%) |    603      15    1514    590 |   90.68       12.40
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     POST /orders (hot)                                                                    600    640    670    690    750    810    930    980   1200   1400   1400   8622
+POST     POST /orders (random)                                                                 530    560    590    600    660    710    800    900   1000   1500   1500   2217
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            590    630    650    680    730    800    900    970   1100   1400   1500  10839
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+1482               POST POST /orders (random): unexpected status=500                                                   
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+[setup] buyer 500명, option pool 200개, hot option_id=1 (stock=1000000)
+[setup] 세션 풀 구축 완료: 500/500명 로그인 성공

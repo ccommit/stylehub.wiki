@@ -1,0 +1,18 @@
+diff --git a/src/main/java/ccommit/stylehub/product/service/ProductService.java b/src/main/java/ccommit/stylehub/product/service/ProductService.java
+index 0d3eb43..dfccc7c 100644
+--- a/src/main/java/ccommit/stylehub/product/service/ProductService.java
++++ b/src/main/java/ccommit/stylehub/product/service/ProductService.java
+@@ -126,9 +126,10 @@ public class ProductService implements ProductPort {
+     // 같은 이유로 복구 후 재고는 DB에서 다시 읽는다. 행 락이 잡혀 있어 복구 수량과 같으면 복구 전 재고가 0이었다는 뜻이다.
+     @Override
+     public void increaseStock(Long optionId, int quantity) {
+-        if (productOptionRepository.increaseStockAtomic(optionId, quantity) == 0) {
+-            throw new BusinessException(ErrorCode.PRODUCT_OPTION_NOT_FOUND);
+-        }
++        ProductOption locked = productOptionRepository.findByIdWithLock(optionId)
++                .orElseThrow(() -> new BusinessException(ErrorCode.PRODUCT_OPTION_NOT_FOUND));
++        locked.increaseStock(quantity);
++        productOptionRepository.flush();
+         OptionStock restored = productOptionRepository.findOptionStock(optionId);
+         if (restored.stockQuantity() == quantity) {
+             evictDetailOnSaleStateChange(restored.productId());
