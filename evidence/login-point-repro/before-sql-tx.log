@@ -1,0 +1,48 @@
+# 일반 로그인(같은 클래스 내부 호출)으로 적립한 포인트가 DB에 반영된다 -> FAIL: org.opentest4j.AssertionFailedError:  expected: 1000  but was: 0
+SQL select o1_0.order_id,o1_0.address_id,o1_0.created_at,o1_0.discount_amount,o1_0.earned_point,o1_0.order_status,o1_0.pg_order_id,o1_0.updated_at,o1_0.used_point,o1_0.user_id from orders o1_0 where o1_0.order_status=? and o1_0.created_at<? fetch first ? rows only
+TX  Creating new transaction with name [null]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+TX  Opened new EntityManager [SessionImpl(1927012620<open>)] for JPA transaction
+TX  Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@5613e43a]
+SQL select u1_0.user_id from users u1_0 where u1_0.email=? fetch first ? rows only
+SQL select u1_0.user_id from users u1_0 where u1_0.name=? fetch first ? rows only
+TX  Found thread-bound EntityManager [SessionImpl(1927012620<open>)] for JPA transaction
+TX  Participating in existing transaction
+SQL insert into users (is_active,approved_at,birth_date,created_at,email,grade,last_login_date,name,password,point_balance,provider,provider_user_id,role,store_deleted_at,store_description,store_like_count,store_name,store_status,total_spent,updated_at,user_id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+TX  Initiating transaction commit
+TX  Committing JPA transaction on EntityManager [SessionImpl(1927012620<open>)]
+TX  Closing JPA EntityManager after transaction
+TX  Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+TX  Opened new EntityManager [SessionImpl(444981859<open>)] for JPA transaction
+TX  Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@218e188e]
+SQL select u1_0.user_id,u1_0.is_active,u1_0.approved_at,u1_0.birth_date,u1_0.created_at,u1_0.email,u1_0.grade,u1_0.last_login_date,u1_0.name,u1_0.password,u1_0.point_balance,u1_0.provider,u1_0.provider_user_id,u1_0.role,u1_0.store_deleted_at,u1_0.store_description,u1_0.store_like_count,u1_0.store_name,u1_0.store_status,u1_0.total_spent,u1_0.updated_at from users u1_0 where u1_0.user_id=?
+TX  Initiating transaction commit
+TX  Committing JPA transaction on EntityManager [SessionImpl(444981859<open>)]
+TX  Closing JPA EntityManager after transaction
+TX  Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+TX  Opened new EntityManager [SessionImpl(958161465<open>)] for JPA transaction
+TX  Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@3b6b0bf4]
+SQL select u1_0.user_id,u1_0.is_active,u1_0.approved_at,u1_0.birth_date,u1_0.created_at,u1_0.email,u1_0.grade,u1_0.last_login_date,u1_0.name,u1_0.password,u1_0.point_balance,u1_0.provider,u1_0.provider_user_id,u1_0.role,u1_0.store_deleted_at,u1_0.store_description,u1_0.store_like_count,u1_0.store_name,u1_0.store_status,u1_0.total_spent,u1_0.updated_at from users u1_0 where u1_0.user_id=?
+TX  Initiating transaction commit
+TX  Committing JPA transaction on EntityManager [SessionImpl(958161465<open>)]
+TX  Closing JPA EntityManager after transaction
+TX  Creating new transaction with name [null]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT
+TX  Opened new EntityManager [SessionImpl(1005497741<open>)] for JPA transaction
+TX  Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@2e8f558c]
+SQL select u1_0.user_id,u1_0.is_active,u1_0.approved_at,u1_0.birth_date,u1_0.created_at,u1_0.email,u1_0.grade,u1_0.last_login_date,u1_0.name,u1_0.password,u1_0.point_balance,u1_0.provider,u1_0.provider_user_id,u1_0.role,u1_0.store_deleted_at,u1_0.store_description,u1_0.store_like_count,u1_0.store_name,u1_0.store_status,u1_0.total_spent,u1_0.updated_at from users u1_0 where u1_0.email=?
+TX  Initiating transaction commit
+TX  Committing JPA transaction on EntityManager [SessionImpl(1005497741<open>)]
+TX  Closing JPA EntityManager after transaction
+TX  Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+TX  Opened new EntityManager [SessionImpl(310898814<open>)] for JPA transaction
+TX  Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@7f4fbfb9]
+SQL select u1_0.user_id,u1_0.is_active,u1_0.approved_at,u1_0.birth_date,u1_0.created_at,u1_0.email,u1_0.grade,u1_0.last_login_date,u1_0.name,u1_0.password,u1_0.point_balance,u1_0.provider,u1_0.provider_user_id,u1_0.role,u1_0.store_deleted_at,u1_0.store_description,u1_0.store_like_count,u1_0.store_name,u1_0.store_status,u1_0.total_spent,u1_0.updated_at from users u1_0 where u1_0.user_id=?
+TX  Initiating transaction commit
+TX  Committing JPA transaction on EntityManager [SessionImpl(310898814<open>)]
+TX  Closing JPA EntityManager after transaction
+TX  Creating new transaction with name [org.springframework.data.jpa.repository.support.SimpleJpaRepository.findById]: PROPAGATION_REQUIRED,ISOLATION_DEFAULT,readOnly
+TX  Opened new EntityManager [SessionImpl(201120837<open>)] for JPA transaction
+TX  Exposing JPA transaction as JDBC [org.springframework.orm.jpa.vendor.HibernateJpaDialect$HibernateConnectionHandle@3fbaeea7]
+SQL select u1_0.user_id,u1_0.is_active,u1_0.approved_at,u1_0.birth_date,u1_0.created_at,u1_0.email,u1_0.grade,u1_0.last_login_date,u1_0.name,u1_0.password,u1_0.point_balance,u1_0.provider,u1_0.provider_user_id,u1_0.role,u1_0.store_deleted_at,u1_0.store_description,u1_0.store_like_count,u1_0.store_name,u1_0.store_status,u1_0.total_spent,u1_0.updated_at from users u1_0 where u1_0.user_id=?
+TX  Initiating transaction commit
+TX  Committing JPA transaction on EntityManager [SessionImpl(201120837<open>)]
+TX  Closing JPA EntityManager after transaction
